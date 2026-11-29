@@ -1,10 +1,59 @@
 [
  {
+  "id": "jGNEKhGhPEQ",
+  "title": "When Ali (ra) Lost in Court | Dr. Omar Suleiman",
+  "channel": "Yaqeen Institute",
+  "date": "2026-11-29T00:02:00+00:00",
+  "short": true
+ },
+ {
+  "id": "6IVODOz_j64",
+  "title": "7 Signs Your Body NEEDS Specific Nutrients",
+  "channel": "Dr. Eric Berg DC",
+  "date": "2026-11-28T23:00:39+00:00",
+  "short": true
+ },
+ {
+  "id": "U7V7SVVjslo",
+  "title": "Genghis Khan targeted the Muslims morale",
+  "channel": "Yaqeen Institute",
+  "date": "2026-11-28T21:13:01+00:00",
+  "short": true
+ },
+ {
+  "id": "Z1JAyaJGiAw",
+  "title": "معجزة حروف \"محمد\" في سورة محمد.. إعجاز عددي يُبهر العقول!",
+  "channel": "عبد الدائم الكحيل",
+  "date": "2026-11-28T21:00:40+00:00",
+  "short": false
+ },
+ {
+  "id": "22wr34Hf-T8",
+  "title": "مترجم ساعته بـ50 دولارًا… يعرضون عليه 300 ريال في اليوم | سعد الصفيان #بترولي",
+  "channel": "إذاعة مختلف",
+  "date": "2026-11-28T20:45:38+00:00",
+  "short": true
+ },
+ {
+  "id": "UFo8zZetTGs",
+  "title": "في اليابان لا تخرج من الدوام قبل مديرك؟ | سعد الصفيان #بترولي",
+  "channel": "إذاعة مختلف",
+  "date": "2026-11-28T20:44:14+00:00",
+  "short": true
+ },
+ {
   "id": "32OtPssK4Kg",
   "title": "كيف لا تعصي الله في الخلوات - لايف السبت - مصطفى حسني",
   "channel": "Mustafa Hosny",
-  "date": "2026-11-28T19:17:05+00:00",
+  "date": "2026-11-28T19:56:54+00:00",
   "short": false
+ },
+ {
+  "id": "S2289IaoM0Q",
+  "title": "لو حملت سكيلز كتير على كلود أو كودكس ومبتستخدمهاش، يبقى الأحسن تشيلها! يا ترى ليه؟",
+  "channel": "غريب الشيخ",
+  "date": "2026-11-28T19:47:43+00:00",
+  "short": true
  },
  {
   "id": "geJ46MRchAo",
@@ -22,7 +71,7 @@
  },
  {
   "id": "uwYv0PhI0IY",
-  "title": "من التقنية إلى هوليوود: كيف قادتني التجارب إلى حياة لم أتوقعها | بودكاست بترولي",
+  "title": "ترك التقنية واتجه للتمثيل: قرارغيّر مسار حياته | بودكاست بترولي",
   "channel": "إذاعة مختلف",
   "date": "2026-11-28T18:18:03+00:00",
   "short": false
@@ -336,13 +385,6 @@
   "short": false
  },
  {
-  "id": "hmW7DWggZuY",
-  "title": "قبضوا عليه بعد 41 بلاغاً… فقال إن سرقت فاسرق جملاً",
-  "channel": "إذاعة مختلف",
-  "date": "2026-11-26T18:40:35+00:00",
-  "short": true
- },
- {
   "id": "-aFJlx2jGB8",
   "title": "بودكاست قبل النوم | الثقة والخذلان.. نثق كي نعيش ونتألم كي نتعلم!",
   "channel": "السبيل",
@@ -355,13 +397,6 @@
   "channel": "جيلان شانيل",
   "date": "2026-11-26T17:00:33+00:00",
   "short": false
- },
- {
-  "id": "hQjYEcoPc4w",
-  "title": "كان متأكداً من نجاحها… فأفلست بـ100 مليون دولار في ليلة",
-  "channel": "إذاعة مختلف",
-  "date": "2026-11-26T16:40:25+00:00",
-  "short": true
  },
  {
   "id": "iq_Tvx_hF_I",
@@ -504,13 +539,6 @@
   "short": false
  },
  {
-  "id": "00cOcYT6c8I",
-  "title": "Creatine After 50: What Happens in 30 Days?",
-  "channel": "Dr. Eric Berg DC",
-  "date": "2026-11-24T23:00:14+00:00",
-  "short": true
- },
- {
   "id": "OSfzMO9szPY",
   "title": "بحس محدش يعرف البراند غيرك؟",
   "channel": "كوتش سما",
@@ -574,13 +602,6 @@
   "short": true
  },
  {
-  "id": "-b20oQERvLI",
-  "title": "How To Read End Times Prophecies About Non-Muslims | Signs of the Hour Ep. 27 | Dr. Omar Suleiman",
-  "channel": "Yaqeen Institute",
-  "date": "2026-11-24T15:00:11+00:00",
-  "short": false
- },
- {
   "id": "FU0PUTQEK5w",
   "title": "ما الذي يرفع الإنسان من مرتبة الرجولة إلى المروءة؟",
   "channel": "إذاعة ثمانية",
@@ -592,13 +613,6 @@
   "title": "مخبوزات الرشاقه للتخسيس #دايت بدون لمس العجين بالمعلقه سهله وسريعه وصفات ايمان عبدالله",
   "channel": "وصفات Eman abdullah",
   "date": "2026-11-24T09:45:26+00:00",
-  "short": true
- },
- {
-  "id": "_w3GNv_i5xc",
-  "title": "Don't Play GTA 6 | Imam Tom Facchine",
-  "channel": "Yaqeen Institute",
-  "date": "2026-11-23T23:06:08+00:00",
   "short": true
  },
  {
@@ -704,13 +718,6 @@
   "title": "ازاي تبقى مثقف؟ 🤓 ملخص كتاب: مشكلة الثقافة لمالك بن نبي #أخضر",
   "channel": "أخضر",
   "date": "2026-11-20T18:45:51+00:00",
-  "short": false
- },
- {
-  "id": "tg_3Rq12V2U",
-  "title": "اقرأ آية تكثير الرزق على الماء ٧ مرات",
-  "channel": "عبد الدائم الكحيل",
-  "date": "2026-11-19T20:15:14+00:00",
   "short": false
  },
  {
@@ -894,13 +901,6 @@
   "channel": "Therapy in a Nutshell",
   "date": "2026-11-12T14:00:06+00:00",
   "short": false
- },
- {
-  "id": "NOBODxHBdY4",
-  "title": "N8n نزلوا Agent شبه Grok Bot مجاني وتقدر تنزله عندك وتربطه ب local model",
-  "channel": "غريب الشيخ",
-  "date": "2026-11-12T12:02:02+00:00",
-  "short": true
  },
  {
   "id": "X9RA-Fl4W38",
