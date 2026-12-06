@@ -1,5 +1,40 @@
 [
  {
+  "id": "3EgKsaXnag8",
+  "title": "شكل العالم الجديد | بودكاست الفجر في منتدى الدوحة",
+  "channel": "إذاعة ثمانية",
+  "date": "2026-12-06T02:00:06+00:00",
+  "short": false
+ },
+ {
+  "id": "iwO-W5kvpaU",
+  "title": "The Problem With Retail Therapy",
+  "channel": "Yaqeen Institute",
+  "date": "2026-12-06T00:00:07+00:00",
+  "short": true
+ },
+ {
+  "id": "_JZ9CcYeHE4",
+  "title": "8 Things You Should Know About Creatine After 50",
+  "channel": "Dr. Eric Berg DC",
+  "date": "2026-12-05T23:00:37+00:00",
+  "short": true
+ },
+ {
+  "id": "MReNlkQlhsQ",
+  "title": "نصحوني أطرده.. فصار أفضل مدير مشروع! | راشد المقبل | بترولي",
+  "channel": "إذاعة مختلف",
+  "date": "2026-12-05T20:41:17+00:00",
+  "short": true
+ },
+ {
+  "id": "MbS0EOQoGiU",
+  "title": "ليسوا خرافة ولا فضائيين.. علماء غربيون يقتربون من الاعتراف بالجن!",
+  "channel": "السبيل",
+  "date": "2026-12-05T20:21:26+00:00",
+  "short": false
+ },
+ {
   "id": "Ze-OoXitoL8",
   "title": "هل انتهى عصر التطبيقات؟",
   "channel": "إذاعة مختلف",
@@ -119,6 +154,13 @@
   "short": true
  },
  {
+  "id": "5-H7sNnHqIg",
+  "title": "قهوة صباحية 🥰",
+  "channel": "جيلان شانيل",
+  "date": "2026-12-05T14:47:03+00:00",
+  "short": false
+ },
+ {
   "id": "k4ejw2Ea6xs",
   "title": "فرق 17 ريال.. ليش يفرق معي؟ | د. عاصم هيثم | بترولي",
   "channel": "إذاعة مختلف",
@@ -207,13 +249,6 @@
   "title": "الميثاق الذي أخذه الله على الأنبياء - مصطفى حسني",
   "channel": "Mustafa Hosny",
   "date": "2026-12-04T21:00:07+00:00",
-  "short": true
- },
- {
-  "id": "Rzk0LFVYTvk",
-  "title": "أدمنت GTA؟.. إي طبعًا ليش أكذب! | د. عاصم هيثم | بترولي",
-  "channel": "إذاعة مختلف",
-  "date": "2026-12-04T20:56:05+00:00",
   "short": true
  },
  {
@@ -525,31 +560,10 @@
   "short": true
  },
  {
-  "id": "69sqS7ysBQc",
-  "title": "The Great Wall of China’s real weakness",
-  "channel": "Yaqeen Institute",
-  "date": "2026-12-02T00:00:35+00:00",
-  "short": true
- },
- {
-  "id": "BKnIPID2G_4",
-  "title": "11 Simple Ways to Fix Your Sleep (#9 Will Surprise You)",
-  "channel": "Dr. Eric Berg DC",
-  "date": "2026-12-01T23:00:11+00:00",
-  "short": true
- },
- {
   "id": "vvx-PuWrxvo",
   "title": "قضايا جريمـ ـة مرعـ بـة تُحكى في (المحكمة).. قريبًا مع محمد الشيباني #أخضر",
   "channel": "أخضر",
   "date": "2026-12-01T18:30:33+00:00",
-  "short": false
- },
- {
-  "id": "FBdr6L4VPBM",
-  "title": "اليوم اللي ماعاد يخلص🤷🏽‍♀️ كيكة برتقال مع بالعودة البرتقال،أكلة هندية بالكريما الكتابية😉روائح خطيرة ",
-  "channel": "جيلان شانيل",
-  "date": "2026-12-01T17:25:58+00:00",
   "short": false
  },
  {
@@ -763,13 +777,6 @@
   "short": false
  },
  {
-  "id": "RQBxc3FwE4k",
-  "title": "علاج السحر بالحجامة",
-  "channel": "السبيل",
-  "date": "2026-11-27T05:57:04+00:00",
-  "short": true
- },
- {
   "id": "f40I9bJQv7E",
   "title": "مراجعة كتاب المخ الأبله - دين برنيت | ظل كتاب #172",
   "channel": "سامي البطاطي",
@@ -796,13 +803,6 @@
   "channel": "إذاعة ثمانية",
   "date": "2026-11-26T13:00:15+00:00",
   "short": true
- },
- {
-  "id": "XXHd7Mo-i3I",
-  "title": "ما الذي يحدث داخل ميليشيا الحوثي | بودكاست الفجر",
-  "channel": "إذاعة ثمانية",
-  "date": "2026-11-26T08:30:00+00:00",
-  "short": false
  },
  {
   "id": "G5MZZ1eA5gQ",
