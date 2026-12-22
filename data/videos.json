@@ -1,10 +1,87 @@
 [
  {
-  "id": "ExAfHhNTscw",
+  "id": "PvmtaRweVaI",
+  "title": "If I Had Cancer, This Is Where I'd Start",
+  "channel": "Dr. Eric Berg DC",
+  "date": "2026-12-21T22:00:26+00:00",
+  "short": true
+ },
+ {
+  "id": "sqMzVeqkxls",
+  "title": "الظواهر الغريبة في مزرعة سكين ووكر",
+  "channel": "السبيل",
+  "date": "2026-12-21T19:30:21+00:00",
+  "short": true
+ },
+ {
+  "id": "Eyo0KQ4Ff2s",
+  "title": "إزاي نستغفر للميت؟ نقول أستغفر الله وتكون النية ليه؟ - مصطفى حسني",
+  "channel": "Mustafa Hosny",
+  "date": "2026-12-21T19:00:20+00:00",
+  "short": true
+ },
+ {
+  "id": "FhRRjRbQj4A",
+  "title": "إذا أردت الرزق فعليك بالصلاة.. قل هذا الدعاء أثناء السجود",
+  "channel": "عبد الدائم الكحيل",
+  "date": "2026-12-21T18:53:35+00:00",
+  "short": false
+ },
+ {
+  "id": "V-7K01nRyxE",
+  "title": "الدرس 51 - اسم الله المجيب جل جلاله - كتاب شرح أسماء الله الحسنى - مصطفى حسني",
+  "channel": "Mustafa Hosny",
+  "date": "2026-12-21T18:00:30+00:00",
+  "short": false
+ },
+ {
+  "id": "AQHLZczyKfc",
+  "title": "ممنوع من السفر 10 سنين.. وصديقه رأى رؤيا! | بودكاست بترولي",
+  "channel": "إذاعة مختلف",
+  "date": "2026-12-21T18:00:16+00:00",
+  "short": true
+ },
+ {
+  "id": "CRgRxy8sN5A",
+  "title": "عمرك فرصة لتغيير حالك",
+  "channel": "محمد الحسن الددو",
+  "date": "2026-12-21T17:45:54+00:00",
+  "short": false
+ },
+ {
+  "id": "3-X5sBi2gA8",
   "title": "راح يطق الأبهر.. ورجع بثلاث كسور! | بودكاست بترولي",
   "channel": "إذاعة مختلف",
-  "date": "2026-12-21T14:39:10+00:00",
+  "date": "2026-12-21T17:20:34+00:00",
   "short": true
+ },
+ {
+  "id": "z0qGIvoLu4A",
+  "title": "بيرضيكم هيك انتو احكموا بقا🤷🏽‍♀️جهزت البيتزا وفرزنتها للطلب، نظفت قدام غرفتي صار يلمع لمع👌🏽",
+  "channel": "جيلان شانيل",
+  "date": "2026-12-21T17:00:06+00:00",
+  "short": false
+ },
+ {
+  "id": "VNCFNvUKaus",
+  "title": "نموذج جديد GPT-Ada متاح للباحثين فقط! وبرنامج جديد بالكامل من Open ai ردا على أنثروبيك🔥",
+  "channel": "غريب الشيخ",
+  "date": "2026-12-21T16:26:49+00:00",
+  "short": true
+ },
+ {
+  "id": "z12-F1DksQU",
+  "title": "The Most Underrated Surah in the Qur’an | Surah As-Sajdah Ep. 3 | Dr. Omar Suleiman",
+  "channel": "Yaqeen Institute",
+  "date": "2026-12-21T15:00:10+00:00",
+  "short": false
+ },
+ {
+  "id": "rcrPM_mcF_k",
+  "title": "ندوب لا ترى: هل نقضي العمر في تعويض طفولتنا | بودكاست غلاف",
+  "channel": "إذاعة مختلف",
+  "date": "2026-12-21T14:54:27+00:00",
+  "short": false
  },
  {
   "id": "XGoJ7F6-6Jg",
@@ -81,13 +158,6 @@
   "title": "حرص علماء الأمة على صحة ما يروون ويحدثون به",
   "channel": "محمد الحسن الددو",
   "date": "2026-12-21T05:00:01+00:00",
-  "short": false
- },
- {
-  "id": "z12-F1DksQU",
-  "title": "The Prophet’s ﷺ Two Nightly Surahs | Surah As-Sajdah: Answering Your Doubts Ep 3 | Dr. Omar Suleiman",
-  "channel": "Yaqeen Institute",
-  "date": "2026-12-21T04:20:10+00:00",
   "short": false
  },
  {
@@ -211,7 +281,7 @@
  },
  {
   "id": "94e5Dx2omSs",
-  "title": "شات جي بي تي بقى عنده عينين، تحديث GTP Live 1.2 الجديد رهيب!",
+  "title": "تحديث ChatGPT اللي هيغير طريقة استخدامك للذكاء الاصطناعي!",
   "channel": "غريب الشيخ",
   "date": "2026-12-20T14:23:10+00:00",
   "short": false
@@ -336,13 +406,6 @@
   "short": false
  },
  {
-  "id": "H1worJ88U5w",
-  "title": "الأعرابي مذموم في كتب الشرع.. وأستاذ العلماء في كتب اللغة! | مناقشة",
-  "channel": "إذاعة مختلف",
-  "date": "2026-12-19T16:59:27+00:00",
-  "short": true
- },
- {
   "id": "PefyiQsOWto",
   "title": "Religious but Rude? How Manners Measure Your Taqwa | Anchored Ep. 14 | Sh. Mohammad Elshinawy",
   "channel": "Yaqeen Institute",
@@ -355,13 +418,6 @@
   "channel": "محمد الحسن الددو",
   "date": "2026-12-19T14:49:43+00:00",
   "short": false
- },
- {
-  "id": "_19Rdz7gBZ0",
-  "title": "أذّن وهو طفل.. وغلط في الميكروفون! | د. محمد آل رميح | بكرة",
-  "channel": "إذاعة مختلف",
-  "date": "2026-12-19T14:00:06+00:00",
-  "short": true
  },
  {
   "id": "Ci2KwE6QtE4",
@@ -385,20 +441,6 @@
   "short": true
  },
  {
-  "id": "XnVXqRh5gt8",
-  "title": "القيام للقادم بين الحظر والكراهة والاستحباب",
-  "channel": "محمد الحسن الددو",
-  "date": "2026-12-19T11:14:46+00:00",
-  "short": false
- },
- {
-  "id": "83jT-R9_Cnw",
-  "title": "الأعمال العظيمة بتبدأ بقلب بيحس باللي حواليه - مصطفى حسني - أسوياء 2",
-  "channel": "Mustafa Hosny",
-  "date": "2026-12-19T11:00:33+00:00",
-  "short": false
- },
- {
   "id": "gaB3dyG5bJM",
   "title": "فطائر المقلاة السائله السريعه بدون دقيق نهائيا لا بيض لا حليب لا فرن حضريها في الخلاط في 5دقائق فقط ",
   "channel": "وصفات Eman abdullah",
@@ -410,13 +452,6 @@
   "title": "Where Doubt Really Comes From | Dr. Omar Suleiman",
   "channel": "Yaqeen Institute",
   "date": "2026-12-18T23:35:06+00:00",
-  "short": true
- },
- {
-  "id": "HuoCvgpnIoQ",
-  "title": "ربنا اغفر لنا ذنوبنا وإسرافنا في أمرنا - دولة التلاوة - مصطفى حسني",
-  "channel": "Mustafa Hosny",
-  "date": "2026-12-18T22:44:35+00:00",
   "short": true
  },
  {
@@ -504,13 +539,6 @@
   "short": true
  },
  {
-  "id": "AWUC68b4ky0",
-  "title": "What Happens If You Use RICE WATER on Your Hair",
-  "channel": "Dr. Eric Berg DC",
-  "date": "2026-12-18T13:00:16+00:00",
-  "short": true
- },
- {
   "id": "3r1CaNDvIh8",
   "title": "رحلة رجل أعمال في مواجهة السرطان | سوالف بزنس",
   "channel": "إذاعة ثمانية",
@@ -547,7 +575,7 @@
  },
  {
   "id": "nvYdtW3zTcs",
-  "title": "مراجعة رواية عودة البحار - جورجي أمادو | ظل كتاب #174",
+  "title": "مراجعة رواية عودة البحار - جورجي أمادو | ظل كتاب 174",
   "channel": "سامي البطاطي",
   "date": "2026-12-17T19:00:16+00:00",
   "short": false
@@ -651,13 +679,6 @@
   "short": true
  },
  {
-  "id": "OSXPoXQiAt8",
-  "title": "بدون أي مناسبة جبت هدية لبنتي بعد جولة بالأكشن🤷🏽‍♀️تنظيف وترتيب البيت ،أطيب كفتة مطفاية بالليمون😋",
-  "channel": "جيلان شانيل",
-  "date": "2026-12-15T17:00:00+00:00",
-  "short": false
- },
- {
   "id": "CO2XlLm_lYc",
   "title": "The first rule of hosting 🎄",
   "channel": "Pick Up Limes",
@@ -749,25 +770,11 @@
   "short": true
  },
  {
-  "id": "h59xs8Ma1vw",
-  "title": "كيف ترقي ابنك من الحسد والعين والمرض \"تطبيق عملي\" ",
-  "channel": "عبد الدائم الكحيل",
-  "date": "2026-12-13T18:48:29+00:00",
-  "short": false
- },
- {
   "id": "ZW0J0XRUiyU",
   "title": "هل الكالسيوم يُضعف عظامك؟ الحقيقة الصادمة",
   "channel": "دكتور بيرج بالعربي",
   "date": "2026-12-13T17:35:26+00:00",
   "short": false
- },
- {
-  "id": "WAPH-6q1K9s",
-  "title": "دمشق رفقاً فالجمالُ متيّمُ",
-  "channel": "السبيل",
-  "date": "2026-12-13T16:44:35+00:00",
-  "short": true
  },
  {
   "id": "EMnTJSIkV44",
@@ -1146,13 +1153,6 @@
   "channel": "Duha Home",
   "date": "2026-11-23T15:11:01+00:00",
   "short": false
- },
- {
-  "id": "IxlEQomrtrM",
-  "title": "الأرقام مش كل حاجة! لازم تجرب على شغلك أنت",
-  "channel": "غريب الشيخ",
-  "date": "2026-11-22T15:51:20+00:00",
-  "short": true
  },
  {
   "id": "pOavu_LeFFU",
